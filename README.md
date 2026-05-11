@@ -1,3 +1,4 @@
+#持续更新中
 # 全栈知识库 | Full-Stack Knowledge Base
 
 一个基于 Obsidian 构建的个人全栈开发知识库，用于系统整理和长期沉淀前端、后端、数据库、DevOps、工程化与项目实战等内容。
